@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ethanreg005.github.io/mulebuy-spreadsheet-category-label-worksheet/sitemap.xml
